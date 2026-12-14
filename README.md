@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Salesforce Customer 360](https://salesforce.com)**  
-
-  Enterprise cloud CRM and CX platform uniting Sales Cloud, Service Cloud, Marketing Cloud, Data Cloud, and Einstein AI agents on a unified metadata architecture.
-
-
-
-- **[SAP Customer Experience (SAP CX)](https://sap.com)**  
-
-  Enterprise CX suite integrating SAP Sales Cloud, Service Cloud, Commerce Cloud, Emarsys marketing, and Customer Data Cloud with back-office SAP S/4HANA ERP.
-
-
-
-- **[HubSpot CRM Platform](https://hubspot.com)**  
-
-  All-in-one inbound CRM suite connecting Marketing Hub, Sales Hub, Service Hub, and Content Hub around a shared Smart CRM database.
-
-
-
-- **[Microsoft Dynamics 365 Customer Engagement](https://microsoft.com)**  
-
-  Modular cloud CRM and CX suite uniting Dynamics 365 Sales, Customer Service, Contact Center, and Customer Insights with Microsoft 365 and Copilot.
-
-
-
-- **[Zoho CRM & Zoho CRM Plus](https://zoho.com)**  
-
-  Unified customer experience platform combining sales automation, omnichannel helpdesk (Zoho Desk), marketing automation, and AI assistant Zia.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Customer service and engagement platform providing omnichannel ticketing, live messaging, self-service help centers, and AI resolution agents.
-
-
-
-- **[Freshworks (Freshsales & Freshdesk)](https://freshworks.com)**  
-
-  Cloud CRM and customer support suite engineered for fast deployment across sales pipelines, omnichannel contact centers, and conversational bots.
-
-
-
-- **[Sprinklr](https://sprinklr.com)**  
-
-  Unified Customer Experience Management (Unified-CXM) platform managing enterprise social media engagement, CCaaS contact centers, and brand reputation across 30+ digital channels.
-
-
-
-- **[Qualtrics XM](https://qualtrics.com)**  
-
-  Enterprise Experience Management platform capturing omnichannel Voice-of-Customer (VoC) feedback, NPS/CSAT journeys, and AI sentiment analytics.
-
-
-
-- **[Medallia](https://medallia.com)**  
-
-  Enterprise customer experience and feedback intelligence cloud uniting survey signals, contact-center speech analytics, and digital session insights.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 Customer Engagement](https://microsoft.com)** | Modular cloud CRM and CX suite uniting Dynamics 365 Sales, Customer Service, Contact Center, and Customer Insights with Microsoft 365 and Copilot. | $50/user/mo (Customer Service Professional) or $65/user/mo (Sales Professional), billed annually | 30-day free trial with full feature access and pre-populated sample data (no permanent free tier) | $331.8B annual revenue (Microsoft FY2026) |
+| **[SAP Customer Experience (SAP CX)](https://sap.com)** | Enterprise CX suite integrating SAP Sales Cloud, Service Cloud, Commerce Cloud, Emarsys marketing, and Customer Data Cloud with back-office SAP S/4HANA ERP. | ~$57–$80/user/mo (est. Sales Cloud V2 entry tier; custom enterprise quotes) | Guided demo / PoC sandbox via sales only (no self-serve free tier or standard free trial) | ~$41.6B annual revenue (SAP FY2025) |
+| **[Salesforce Customer 360](https://salesforce.com)** | Enterprise cloud CRM and CX platform uniting Sales Cloud, Service Cloud, Marketing Cloud, Data Cloud, and Einstein AI agents on a unified metadata architecture. | $25/user/mo (Starter Suite) | Free Suite forever (up to 2 users, basic lead/contact management, no custom objects) + 30-day free trial on paid suites (up to 10 users, no credit card) | $41.5B annual revenue (FY2026) |
+| **[HubSpot CRM Platform](https://hubspot.com)** | All-in-one inbound CRM suite connecting Marketing Hub, Sales Hub, Service Hub, and Content Hub around a shared Smart CRM database. | $20/seat/mo (Starter Tier, billed annually) | Forever-free CRM: up to 2 users, 1,000 contacts, 2,000 marketing emails/mo (with branding), 1 deal pipeline, 10 custom properties | $3.13B annual revenue (FY2025) |
+| **[Zoho CRM & Zoho CRM Plus](https://zoho.com)** | Unified customer experience platform combining sales automation, omnichannel helpdesk (Zoho Desk), marketing automation, and AI assistant Zia. | $14/user/mo (Standard, billed annually) | Forever-free Edition: up to 3 users, 5,000 records, 1 GB storage, standard reports, no custom fields | ~$1.5B annual revenue (FY2025) |
+| **[Qualtrics XM](https://qualtrics.com)** | Enterprise Experience Management platform capturing omnichannel Voice-of-Customer (VoC) feedback, NPS/CSAT journeys, and AI sentiment analytics. | $420/mo ($5,040/yr billed annually for Strategic Research; CX/EX suites custom) | Forever-free Surveys account: 1 user, max 3 active surveys, 30 questions/survey, 500 total responses, no email distribution | ~$1.5B+ est. annual revenue ($12.5B private valuation) |
+| **[Zendesk](https://zendesk.com)** | Customer service and engagement platform providing omnichannel ticketing, live messaging, self-service help centers, and AI resolution agents. | $19/agent/mo (Support Team) or $55/agent/mo (Suite Team), billed annually | 14-day free trial of Suite Professional (no credit card required; no permanent free tier) | ~$1.4B+ TTM revenue ($10.2B PE valuation) |
+| **[Freshworks (Freshsales & Freshdesk)](https://freshworks.com)** | Cloud CRM and customer support suite engineered for fast deployment across sales pipelines, omnichannel contact centers, and conversational bots. | $9/user/mo (Freshsales Growth) or $19/agent/mo (Freshdesk Growth), billed annually | Freshsales forever-free (up to 3 users, 1 pipeline, no workflows); Freshdesk 14-day free trial (no permanent free tier) | $934M TTM revenue ($3.4B–$3.5B market cap) |
+| **[Sprinklr](https://sprinklr.com)** | Unified Customer Experience Management (Unified-CXM) platform managing enterprise social media engagement, CCaaS contact centers, and brand reputation across 30+ digital channels. | ~$50,000–$100,000/yr starting enterprise contracts (custom quote) | Guided demo / custom PoC via sales only (no self-serve free tier or free trial) | $857.2M annual revenue (FY2026) |
+| **[Medallia](https://medallia.com)** | Enterprise customer experience and feedback intelligence cloud uniting survey signals, contact-center speech analytics, and digital session insights. | ~$13,000–$20,000+/yr starting mid-market contracts (custom quote) | Guided demo via sales only (no free tier or free trial) | ~$500M–$1B est. annual revenue |
 
 
 
