@@ -1,46 +1,54 @@
-# Awesome-Customer-Experience-CX-CRM
+<div align="center">
 
-## Top Customer Experience (CX) & CRM Ecosystem
+![Awesome Customer Experience & CX CRM Banner](./assets/banner.svg)
 
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/CRM-%26%20CX%20Ecosystem-0ea5e9?style=flat-square" alt="CRM & CX Ecosystem" />
+  <img src="https://img.shields.io/badge/Updated-December%202026-10b981?style=flat-square" alt="Last Updated December 2026" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+</div>
+
+# 🚀 Awesome Customer Experience (CX) & CRM
+
+## 🌟 Top Customer Experience (CX) & CRM Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
 *Focused on Customer Relationship Management (CRM), Omnichannel Customer Engagement, Support Helpdesks, Marketing Automation & Voice of Customer (VoC)*  
-
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Customer Experience (CX) & CRM**. These platforms unify sales pipeline management, omnichannel customer support (email, live chat, WhatsApp, social, voice), marketing lifecycle journeys, customer data profiles (CDP), and NPS/CSAT feedback loops into a connected customer engagement architecture.
 
+**Examples** include Salesforce Customer 360, SAP Customer Experience (SAP CX), Microsoft Dynamics 365, HubSpot, Zoho CRM, Zendesk, Freshworks, Sprinklr, Qualtrics, and Medallia.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Customer Experience (CX) & CRM**. These platforms unify sales pipeline management, omnichannel customer support (email, live chat, WhatsApp, social, voice), marketing lifecycle journeys, customer data profiles, and NPS/CSAT feedback loops into a connected customer engagement architecture.
-
-
-
-**Examples** include SAP Customer Experience (SAP CX), Salesforce Customer 360, HubSpot, Microsoft Dynamics 365, Zendesk, Freshworks, Zoho CRM, Sprinklr, Medallia, and Qualtrics (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for modern self-hosted CRMs (`Twenty`, `EspoCRM`, `SuiteCRM`, `Odoo CRM`, `ERPNext`, `Krayin`), omnichannel customer support & live chat (`Chatwoot`, `Zammad`, `FreeScout`), open-source marketing & customer journey automation (`Mautic`, `Dittofeed`, `Listmonk`), and Voice-of-Customer / CDP tools (`Formbricks`, `RudderStack`, `PostHog`) — ideal for revenue operations, customer support leaders, and developers building sovereign CX & CRM stacks.
-
-
+**Open-source emphasis**: This section features active self-hosted CRMs (`Twenty`, `Odoo`, `ERPNext`, `Krayin`, `SuiteCRM`, `EspoCRM`, `Frappe CRM`), omnichannel customer support & live chat (`Chatwoot`, `Zammad`, `FreeScout`), open-source marketing & notification engines (`Novu`, `Listmonk`, `Mautic`, `Plunk`, `Dittofeed`), and Voice-of-Customer / CDP tools (`PostHog`, `Formbricks`, `RudderStack`) — ideal for revenue operations, customer support leaders, and developers building sovereign CX & CRM stacks.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [☕ Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **CRM and Customer Experience (CX) software market** is valued at roughly **$86B–$126B** for CRM and **$16B–$26B** for specialized CX management in 2026, growing at ~10%–15% CAGR. The sector has a **hybrid structure**: it is **concentrated at the top** (with enterprise leaders like Salesforce, Microsoft, and SAP capturing ~60% of enterprise spend), yet **highly fragmented across the broader ecosystem** as specialized SaaS, AI-native, and open-source platforms rapidly gain share in mid-market, SMB, and vertical segments.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,162 +63,112 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Sprinklr](https://sprinklr.com)** | Unified Customer Experience Management (Unified-CXM) platform managing enterprise social media engagement, CCaaS contact centers, and brand reputation across 30+ digital channels. | ~$50,000–$100,000/yr starting enterprise contracts (custom quote) | Guided demo / custom PoC via sales only (no self-serve free tier or free trial) | $857.2M annual revenue (FY2026) |
 | **[Medallia](https://medallia.com)** | Enterprise customer experience and feedback intelligence cloud uniting survey signals, contact-center speech analytics, and digital session insights. | ~$13,000–$20,000+/yr starting mid-market contracts (custom quote) | Guided demo via sales only (no free tier or free trial) | ~$500M–$1B est. annual revenue |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
-
-
-
-- **[Twenty](https://github.com)**  
-
+- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub Repo stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   Modern, community-driven open-source Salesforce alternative featuring a sleek UI, customizable data models, Kanban pipelines, email/calendar sync, and GraphQL/REST APIs.
 
-
-
-- **[Chatwoot](https://github.com)**  
-
-  Leading open-source omnichannel customer engagement platform uniting website live chat, email, WhatsApp, Instagram, Telegram, SMS, and a self-service Help Center in one inbox.
-
-
-
-- **[Odoo (CRM, Sales, Helpdesk & Marketing)](https://github.com)**  
-
+- **[Odoo (CRM, Sales, Helpdesk & Marketing)](https://github.com/odoo/odoo)** [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite offering visual sales pipelines, VoIP/email logging, customer helpdesk ticketing, live chat, and marketing automation tightly coupled with ERP.
 
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP and CRM/Helpdesk suite built on the Frappe Framework offering deal pipelines, call logs, email integration, and native order sync.
 
-
-- **[SuiteCRM](https://github.com)**  
-
-  Mature, enterprise-grade open-source CRM platform providing full account/contact management, workflow automation, quotes/contracts, and role-based access control.
-
-
-
-- **[EspoCRM](https://github.com)**  
-
-  Fast, lightweight open-source CRM web application featuring an entity/layout designer, BPM workflow engine, shared calendars, and rich REST APIs.
-
-
-
-- **[Mautic](https://github.com)**  
-
-  World's largest open-source marketing automation and customer journey platform enabling dynamic contact segmentation, lead scoring, multi-channel campaigns, and form capture.
-
-
-
-- **[Zammad](https://github.com)**  
-
-  Modern web-based open-source helpdesk and customer support system supporting omnichannel ticketing (email, chat, phone, social), knowledge bases, and SLA tracking.
-
-
-
-- **[ERPNext (Frappe CRM & Helpdesk)](https://github.com)**  
-
-  Modern open-source CRM and Helpdesk suite built on the Frappe Framework offering deal pipelines, call logs, WhatsApp/email integration, and native ERP order sync.
-
-
-
-- **[Krayin CRM](https://github.com)**  
-
-  Open-source CRM system built on Laravel and Vue.js tailored for SMBs to manage leads, sales pipelines, email sync, quotes, and warehouse products.
-
-
-
-- **[Monica](https://github.com)**  
-
-  Open-source personal and relationship management system designed for tracking interactions, reminders, notes, and contact histories with full privacy.
-
-
-
-- **[FreeScout](https://github.com)**  
-
-  Self-hosted, ultra-lightweight Help Scout and Zendesk alternative built on PHP/Laravel with shared team inboxes, collision detection, and modular plugins.
-
-
-
-- **[Formbricks](https://github.com)**  
-
-  Open-source Experience Management (Qualtrics/Medallia alternative) enabling targeted in-app micro-surveys, NPS/CSAT tracking, and customer feedback loops.
-
-
-
-- **[Dittofeed](https://github.com)**  
-
-  Open-source customer engagement and lifecycle messaging engine triggering personalized email, SMS, and mobile push journeys from real-time CDP events.
-
-
-
-- **[Listmonk](https://github.com)**  
-
-  High-performance, self-hosted newsletter and mailing list manager written in Go capable of sending millions of transactional and lifecycle customer messages.
-
-
-
-- **[RudderStack (`rudder-server`)](https://github.com)**  
-
-  Open-source warehouse-first Customer Data Platform collecting customer events across web/mobile apps and syncing unified profiles to CRMs and warehouses.
-
-
-
-- **[PostHog](https://github.com)**  
-
+- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub Repo stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
   All-in-one open-source product analytics and customer experience suite combining person profiles, session replay, event funnels, feature flags, and user surveys.
 
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub Repo stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  Leading open-source omnichannel customer engagement platform uniting website live chat, email, WhatsApp, Instagram, Telegram, SMS, and a self-service Help Center in one inbox.
 
+- **[Novu](https://github.com/novuhq/novu)** [![GitHub Repo stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+  Open-source notification infrastructure for customer engagement, unifying in-app, email, SMS, push, and chat notifications with workflow orchestration.
 
-- **[CiviCRM](https://github.com)**  
+- **[Monica](https://github.com/monicahq/monica)** [![GitHub Repo stars](https://img.shields.io/github/stars/monicahq/monica?style=social&color=white)](https://github.com/monicahq/monica/stargazers)  
+  Open-source personal and relationship management system designed for tracking interactions, reminders, notes, and contact histories with full privacy.
 
-  Open-source constituent and relationship management platform widely used by nonprofits, associations, and civic organizations for donor, member, and event engagement.
+- **[Listmonk](https://github.com/knadh/listmonk)** [![GitHub Repo stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers)  
+  High-performance, self-hosted newsletter and mailing list manager written in Go capable of sending millions of transactional and lifecycle customer messages.
 
+- **[Krayin CRM](https://github.com/krayin/laravel-crm)** [![GitHub Repo stars](https://img.shields.io/github/stars/krayin/laravel-crm?style=social&color=white)](https://github.com/krayin/laravel-crm/stargazers)  
+  Open-source CRM system built on Laravel and Vue.js tailored for SMBs to manage leads, sales pipelines, email sync, quotes, and warehouse products.
 
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub Repo stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source Experience Management (Qualtrics/Medallia alternative) enabling targeted in-app micro-surveys, NPS/CSAT tracking, and customer feedback loops.
 
-- **[Corteza](https://github.com)**  
+- **[Mautic](https://github.com/mautic/mautic)** [![GitHub Repo stars](https://img.shields.io/github/stars/mautic/mautic?style=social&color=white)](https://github.com/mautic/mautic/stargazers)  
+  World's largest open-source marketing automation and customer journey platform enabling dynamic contact segmentation, lead scoring, multi-channel campaigns, and form capture.
 
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub Repo stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+  Modern web-based open-source helpdesk and customer support system supporting omnichannel ticketing (email, chat, phone, social), knowledge bases, and SLA tracking.
+
+- **[SuiteCRM](https://github.com/salesagility/SuiteCRM)** [![GitHub Repo stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers)  
+  Mature, enterprise-grade open-source CRM platform providing full account/contact management, workflow automation, quotes/contracts, and role-based access control.
+
+- **[Plunk](https://github.com/useplunk/plunk)** [![GitHub Repo stars](https://img.shields.io/github/stars/useplunk/plunk?style=social&color=white)](https://github.com/useplunk/plunk/stargazers)  
+  Open-source email platform for SaaS teams to trigger transactional emails, lifecycle onboarding sequences, and customer broadcasts via API.
+
+- **[FreeScout](https://github.com/freescout-help-desk/freescout)** [![GitHub Repo stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+  Self-hosted, ultra-lightweight Help Scout and Zendesk alternative built on PHP/Laravel with shared team inboxes, collision detection, and modular plugins.
+
+- **[RudderStack (`rudder-server`)](https://github.com/rudderlabs/rudder-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
+  Open-source warehouse-first Customer Data Platform collecting customer events across web/mobile apps and syncing unified profiles to CRMs and warehouses.
+
+- **[Frappe CRM](https://github.com/frappe/crm)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/crm?style=social&color=white)](https://github.com/frappe/crm/stargazers)  
+  Modern, lightweight open-source CRM built on Frappe with customizable deal stages, call logging, email integration, and clean UI.
+
+- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+  Fast, lightweight open-source CRM web application featuring an entity/layout designer, BPM workflow engine, shared calendars, and rich REST APIs.
+
+- **[Dittofeed](https://github.com/dittofeed/dittofeed)** [![GitHub Repo stars](https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white)](https://github.com/dittofeed/dittofeed/stargazers)  
+  Open-source customer engagement and lifecycle messaging engine triggering personalized email, SMS, and mobile push journeys from real-time CDP events.
+
+- **[Corteza](https://github.com/cortezaproject/corteza)** [![GitHub Repo stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
   Enterprise open-source low-code platform and Salesforce-compatible CRM suite featuring federated data integration, workflow automation, and granular RBAC.
 
+- **[CiviCRM](https://github.com/civicrm/civicrm-core)** [![GitHub Repo stars](https://img.shields.io/github/stars/civicrm/civicrm-core?style=social&color=white)](https://github.com/civicrm/civicrm-core/stargazers)  
+  Open-source constituent and relationship management platform widely used by nonprofits, associations, and civic organizations for donor, member, and event engagement.
 
+### 🧩 Additional Strong Open-Source Options
 
-### Additional Strong Open-Source Options
-
-
-
-- **[Cal.com](https://github.com)** for open-source inbound lead scheduling, round-robin sales routing, and customer discovery call booking.
-
-- **[Documenso](https://github.com)** for self-hosted, legally binding e-signatures on sales proposals, MSAs, and customer order forms.
-
-- **[n8n](https://github.com)** for automating bi-directional syncs between CRMs, helpdesks, billing platforms, and Slack/Teams notifications.
-
-- **[Apache Superset](https://github.com)** and **[Metabase](https://github.com)** for building sales pipeline velocity, net revenue retention, and support SLA dashboards.
-
+- **[Cal.com](https://github.com/calcom/cal.com)** for open-source inbound lead scheduling, round-robin sales routing, and customer discovery call booking.
+- **[Documenso](https://github.com/documenso/documenso)** for self-hosted, legally binding e-signatures on sales proposals, MSAs, and customer order forms.
+- **[n8n](https://github.com/n8n-io/n8n)** for automating bi-directional syncs between CRMs, helpdesks, billing platforms, and Slack/Teams notifications.
+- **[Apache Superset](https://github.com/apache/superset)** and **[Metabase](https://github.com/metabase/metabase)** for building sales pipeline velocity, net revenue retention, and support SLA dashboards.
 - Many community **Local LLM + RAG** bots (`Onyx / Danswer`, `Open-WebUI`) integrated with Chatwoot/Zammad for automated Tier-1 customer support deflection.
-
-
 
 **Frameworks for building custom systems**: Combine **Twenty / EspoCRM** (sales & account CRM), **Chatwoot / Zammad** (omnichannel customer support), **Mautic / Dittofeed** (lifecycle marketing), **Formbricks** (NPS/CSAT VoC), and **RudderStack** (customer data layer) for a sovereign Customer Experience & CRM stack.
 
+---
 
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
 4. Submit PR with a short explanation.
-
-
 
 Star the repo if you find it useful!
 
+---
 
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Customer-Experience-CX-CRM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Customer-Experience-CX-CRM&type=date&legend=top-left)
 
-## Disclaimer
+---
 
+## ☕ Support
 
+Thank you for exploring **Awesome Customer Experience (CX) & CRM**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new CX/CRM tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Customer Experience and CRM platforms store extensive customer PII, communication histories, and consent records; deployments must enforce opt-in marketing preferences, anti-spam rules (CAN-SPAM, PECR, TRAI DLT), Right-to-Erasure workflows, and regional privacy compliance (GDPR, CCPA/CPRA, India's DPDP Act).

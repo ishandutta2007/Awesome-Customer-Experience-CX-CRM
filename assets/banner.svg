@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Orbs (Background) -->
+  <circle cx="200" cy="100" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;240;200" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;130;100" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;190;220" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <path d="M 40 250 Q 300 180 600 240 T 1160 190" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.25" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" values="0;-64" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 40 80 Q 350 140 650 70 T 1160 110" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.2" stroke-dasharray="6 10">
+    <animate attributeName="stroke-dashoffset" values="0;64" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Dark Backdrop for Crisp Readability -->
+  <rect x="80" y="62" width="1040" height="196" rx="14" fill="#0f172a" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="132" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    Awesome Customer Experience &amp; CX CRM
+  </text>
+  <text x="600" y="174" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+    Curated SaaS Platforms &amp; Open-Source Projects for CRM, Support, Marketing &amp; VoC
+  </text>
+
+  <!-- Foreground Feature Pills -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="230" y="202" width="140" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="300" y="223" fill="#38bdf8">CRM &amp; Sales</text>
+
+    <rect x="390" y="202" width="170" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="475" y="223" fill="#818cf8">Omnichannel CX</text>
+
+    <rect x="580" y="202" width="190" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+    <text x="675" y="223" fill="#c084fc">Marketing Automation</text>
+
+    <rect x="790" y="202" width="180" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="880" y="223" fill="#34d399">Open-Source Stack</text>
+  </g>
+</svg>
